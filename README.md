@@ -63,6 +63,9 @@ Learn more at the [LDT4SSC project website](https://ldt4ssc.eu/) and the [LDT4SS
 
 ## Funding
 
-<img src="https://github.com/ALEX-LDT/.github/raw/main/profile/eu-emblem.png" alt="Co-funded by the European Union" height="60">
+<p>
+  <img src="https://github.com/ALEX-LDT/.github/raw/main/profile/eu-emblem.png" alt="Co-funded by the European Union" height="60">
+  <a href="https://ldt4ssc.eu"><img src="https://github.com/ALEX-LDT/.github/raw/main/profile/logos/ldt4ssc.png" alt="LDT4SSC" height="40"></a>
+</p>
 
 Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or Digital Europe Programme. Neither the European Union nor the Digital Europe Programme can be held responsible for them. The LDT4SSC consortium and the European Commission are not responsible for any use that may be made of the information it contains.
